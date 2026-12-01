@@ -6,6 +6,7 @@
 <meta name="csrf-token" content="{{ csrf_token() }}">
 <title>@yield('title', 'UMKM Kopi BPK RI')</title>
 <meta name="description" content="Sistem Operasional Terintegrasi UMKM Kopi BPK RI — Koperasi BPK RI">
+<link rel="icon" type="image/png" href="{{ asset('images/logo-umkm-kopi.png') }}">
 <link rel="stylesheet" href="{{ asset('css/app.css') }}">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
 @stack('styles')
@@ -19,7 +20,7 @@
 <aside class="sidebar" id="sidebar">
   <div class="brand">
     <div class="brand-icon">
-      <span class="material-symbols-outlined">local_cafe</span>
+      <img src="{{ asset('images/logo-umkm-kopi.png') }}" alt="Logo UMKM Kopi BPK RI">
     </div>
     <div style="flex:1;min-width:0">
       <div class="brand-name">UMKM Kopi BPK RI</div>
