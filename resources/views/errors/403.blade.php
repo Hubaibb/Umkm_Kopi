@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>403 — Akses Ditolak</title>
+<link rel="icon" type="image/png" href="{{ asset('images/logo-umkm-kopi.png') }}">
 <link rel="stylesheet" href="{{ asset('css/app.css') }}">
 </head>
 <body style="display:flex;align-items:center;justify-content:center;min-height:100vh;flex-direction:column;text-align:center;padding:24px">

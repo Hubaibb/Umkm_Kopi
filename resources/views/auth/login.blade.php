@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Login — UMKM Kopi BPK RI</title>
 <meta name="description" content="Login ke Sistem Operasional UMKM Kopi BPK RI">
+<link rel="icon" type="image/png" href="{{ asset('images/logo-umkm-kopi.png') }}">
 <link rel="stylesheet" href="{{ asset('css/app.css') }}">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
 <style>
@@ -19,13 +20,13 @@
   }
   .login-brand { text-align: center; margin-bottom: 28px; }
   .login-icon {
-    width: 60px; height: 60px;
-    background: var(--coffee); color: #fff;
+    width: 72px; height: 72px;
     border-radius: 18px;
     display: inline-grid; place-items: center;
     margin-bottom: 14px;
+    overflow: hidden;
   }
-  .login-icon .material-symbols-outlined { font-size: 30px; }
+  .login-icon img { width: 100%; height: 100%; object-fit: contain; display: block; }
   .login-title { font-size: 22px; font-weight: 800; color: var(--coffee); letter-spacing: -.03em; }
   .login-sub   { font-size: 12px; color: var(--muted); margin-top: 4px; }
   .field { margin-bottom: 16px; }
@@ -57,7 +58,7 @@
   <div class="login-card">
     <div class="login-brand">
       <div class="login-icon">
-        <span class="material-symbols-outlined">local_cafe</span>
+        <img src="{{ asset('images/logo-umkm-kopi.png') }}" alt="Logo UMKM Kopi BPK RI">
       </div>
       <div class="login-title">UMKM Kopi BPK RI</div>
       <div class="login-sub">Koperasi BPK RI · Sistem Operasional</div>
